@@ -20,11 +20,12 @@ If you click on the record you want in chat, it will automatically pull it up de
 As you can see in the above image, the date / time of the death are recorded along with who / what killed the player.
 There will be a location shown as well that if clicked on will teleport you directly to the spot the player died.
 
-Followed by a list of items they were carrying...   Note if the items have NOT been picked up by anyone they will show up gray.   
-*RECOVERED* (colored green) are items that were picked up by the player who died.
-*PLAYER*    (colored red) are items that were picked up by another player ( also named)
-*CREATURE*  (colored purple) are items that were picked up by a creature (villager, zombie etc)
-*ENTITY*    (colored gray) would be items picked up by a hopper or other non living entity.
+Followed by a list of items they were carrying...   <BR>
+Note if the items have NOT been picked up by anyone they will show up gray.   <BR>
+*RECOVERED* (colored green) are items that were picked up by the player who died. <BR>
+*PLAYER*    (colored red) are items that were picked up by another player ( also named)<BR>
+*CREATURE*  (colored purple) are items that were picked up by a creature (villager, zombie etc)<BR>
+*ENTITY*    (colored gray) would be items picked up by a hopper or other non living entity.<BR><BR>
 
 Down at the bottom (and provided you are high enough rank)  there will be a REIMBURSE link.   Clicking this will recreate every single item the player was carrying and load it into YOUR inventory.    This will also lock the death event and prevent any further automatic reimbursals.
 
