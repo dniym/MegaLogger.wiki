@@ -7,8 +7,9 @@ Commands:
 /deathlog id <number>          - Used to view a specific death log by it's id number.
 /deathlog player <player_name> - Used to search for deaths involving a specific player.
 
-When you invoke /deathlog you'll get a screen of results (if any exist).
+When you invoke /deathlog you'll get a screen of results (if any exist).  In the image below it shows who or what killed the player, monsters show up in gray, while players show up in aqua.
 ![deathlog1](https://user-images.githubusercontent.com/7481221/187126621-493d6755-ef93-445e-bbe2-fd374fa2ad37.PNG)
+
 
 You may hover your mouse over a specific record to see what items were lost by the player, or if the record has already been reimbursed.
 ![deathlog2](https://user-images.githubusercontent.com/7481221/187126781-2b2e4c24-b35c-4c81-b549-c9f493f3b464.PNG)
