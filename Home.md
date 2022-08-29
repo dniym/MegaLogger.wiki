@@ -26,4 +26,10 @@ Followed by a list of items they were carrying...   Note if the items have NOT b
 *CREATURE*  (colored purple) are items that were picked up by a creature (villager, zombie etc)
 *ENTITY*    (colored gray) would be items picked up by a hopper or other non living entity.
 
-Down at the bottom (and provided you are high enough rank)  there will be a REIMBURSE link.   Clicking this will recreate every single item the player was carrying and load it into YOUR inventory.    This will also lock the death event and prevent any further automatic reimbursals.  
+Down at the bottom (and provided you are high enough rank)  there will be a REIMBURSE link.   Clicking this will recreate every single item the player was carrying and load it into YOUR inventory.    This will also lock the death event and prevent any further automatic reimbursals.
+
+
+**A note on enchanted items**  
+![deathlog4](https://user-images.githubusercontent.com/7481221/187129448-b4759857-d8e8-4fc9-b626-ff6f3d2679b8.PNG)
+if a player had items that were enchanted when you mouse over them you can look and verify the enchants reported by the player on a potential lost item are valid.  As well as the condition of the item and name if it so has one.
+
