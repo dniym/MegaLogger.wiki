@@ -1,0 +1,25 @@
+Welcome to the MegaLogger wiki!
+
+This wiki will help you understand how to use the new PlayerDeath logging commands to investigate a player death report / complaint.
+
+Commands:
+/deathlog                      - This command when used by itself simply lists all recent deathLog entries.
+/deathlog id <number>          - Used to view a specific death log by it's id number.
+/deathlog player <player_name> - Used to search for deaths involving a specific player.
+
+When you invoke /deathlog you'll get a screen of results (if any exist).
+![deathlog1](https://user-images.githubusercontent.com/7481221/187126621-493d6755-ef93-445e-bbe2-fd374fa2ad37.PNG)
+
+You may hover your mouse over a specific record to see what items were lost by the player, or if the record has already been reimbursed.
+![deathlog2](https://user-images.githubusercontent.com/7481221/187126781-2b2e4c24-b35c-4c81-b549-c9f493f3b464.PNG)
+
+If you click on the record you want in chat, it will automatically pull it up details about the event for you.
+![deathlog3](https://user-images.githubusercontent.com/7481221/187126959-78d6627a-453b-4217-8be8-c41f3e6bc0a3.PNG)
+
+As you can see in the above image, the date / time of the death are recorded along with who / what killed the player.
+Followed by a list of items they were carrying...   Note if the items have NOT been picked up by anyone they will show up gray.   
+*RECOVERED* (colored green) are items that were picked up by the player who died.
+*PLAYER*    (colored red) are items that were picked up by another player ( also named)
+*CREATURE*  (colored purple) are items that were picked up by a creature (villager, zombie etc)
+*ENTITY*    (colored gray) would be items picked up by a hopper or other non living entity.
+
