@@ -6,13 +6,15 @@ Commands:<BR>
 /deathlog                      - This command when used by itself simply lists all recent deathLog entries.<BR>
 /deathlog id `<number>`          - Used to view a specific death log by it's id number.<BR>
 /deathlog player `<player_name>` - Used to search for deaths involving a specific player.<BR>
+/deathlog include `<reason>`     - Used to search for deaths involving a specific type of death, (FALLING,LAVA,MONSTER etc.)<BR>
 <BR><BR>
-When you invoke /deathlog you'll get a screen of results (if any exist).  In the image below it shows who or what killed the player, monsters show up in gray, while players show up in aqua.  `***NOTE: The date is wrong in these pix but I will fix that***`
-![deathlog1](https://user-images.githubusercontent.com/7481221/187126621-493d6755-ef93-445e-bbe2-fd374fa2ad37.PNG)
+When you invoke /deathlog with no other arguments you'll get a screen of results (if any exist).  You'll see a screen similar to the image below.<BR>
+![deathlog1](https://user-images.githubusercontent.com/7481221/187533126-fc34413d-9593-4773-b6de-2ced550a046f.PNG)
 
 
-You may hover your mouse over a specific record to see what items were lost by the player, or if the record has already been reimbursed.
-![deathlog2](https://user-images.githubusercontent.com/7481221/187126781-2b2e4c24-b35c-4c81-b549-c9f493f3b464.PNG)
+You may hover your mouse over a specific record to see what items were lost by the player, or if the record has already been reimbursed.  Note enchanted items will be identified with the word *Enchanted* in yellow.   This can make it easy to see if a player lost a valuable enchanted item.
+![deathlog2](https://user-images.githubusercontent.com/7481221/187533348-e90a1d2d-392c-4077-a836-629dd3e8ad0c.PNG)
+
 
 If you click on the record you want in chat, it will automatically pull it up details about the event for you.
 ![deathlog3](https://user-images.githubusercontent.com/7481221/187126959-78d6627a-453b-4217-8be8-c41f3e6bc0a3.PNG)
