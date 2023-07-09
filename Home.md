@@ -7,12 +7,11 @@ Commands:<BR>
 /deathlog id `<number>`          - Used to view a specific death log by it's id number.<BR>
 /deathlog player `<player_name>` - Used to search for deaths involving a specific player.<BR>
 /deathlog include `<reason>`     - Used to search for deaths involving a specific type of death, (FALLING,LAVA,MONSTER etc.)<BR>
-<BR><BR>
-Deathlog now supports looking up past events, previously they were only accessible until the server restarted.
-/lookup                        - This command when used by itself will pull up the latest 50 stored deaths. **
+/lookup                        - This command when used by itself will pull up the latest 50 stored deaths. **<BR>
 /lookup player '<player_name>'   - Used to search for deaths involving a specific player.<BR>
-/lookup between '<Start_Date> <End_Date>' - Used to search for a death that happened between two date ranges.
- ** when looking up simply click on the desired deathlog in chat for more detailed information.
+/lookup between '<Start_Date> <End_Date>' - Used to search for a death that happened between two date ranges.<BR>
+ ** when looking up simply click on the desired deathlog in chat for more detailed information.<BR>
+Deathlog now supports looking up past events, previously they were only accessible until the server restarted.<BR><BR>
 
 <BR><BR>
 When you invoke /deathlog with no other arguments you'll get a screen of results (if any exist).  You'll see a screen similar to the image below.<BR>
