@@ -7,7 +7,7 @@ Commands:<BR>
 /deathlog id `<number>`          - Used to view a specific death log by it's id number.<BR>
 /deathlog player `<player_name>` - Used to search for deaths involving a specific player.<BR>
 /deathlog include `<reason>`     - Used to search for deaths involving a specific type of death, (FALLING,LAVA,MONSTER etc.)<BR>
-[/lookup](https://github.com/dniym/MegaLogger/wiki/Lookup)/lookup                        - Use this command to search for older death records *click for more info*. **<BR>
+[/lookup](https://github.com/dniym/MegaLogger/wiki/Lookup)                        - Use this command to search for older death records *click for more info*. **<BR>
 
 Deathlog now supports looking up past events, previously they were only accessible until the server restarted.<BR><BR>
 
