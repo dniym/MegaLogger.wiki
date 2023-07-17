@@ -5,10 +5,19 @@ Simply use /lookup by itself to start a search, you'll be shown a screen in chat
 
 Here you can easily click on the options in YELLOW to change them, for example lets assume we know the player's name that died. <BR>
 Once you click on NONE on the line that says Selected Player:  the command line will automatically add in the command for you on the command line, all you need to do is specify the player's name.
-![image](https://github.com/dniym/MegaLogger/assets/7481221/70edddd8-a8a4-4d9d-b6bd-2f258a173b7a)<BR>
+![lookup4](https://github.com/dniym/MegaLogger/assets/7481221/34964157-564a-4f39-928c-261be488e374)
+
+<BR><BR>
+
+
+Now the screen has updated to show that we've selected Ryjaxblast<br>
+![lookup3](https://github.com/dniym/MegaLogger/assets/7481221/9eea4829-6396-4d9b-8afa-9c3b0f97c575)<BR>
+If we click on **Execute Search** in GOLD the lookup command will pull up any deathlog that Ryjaxblast was either the attacker or victim.<BR><BR>
 
 
 
-![lookup1](https://github.com/dniym/MegaLogger/assets/7481221/38de2cc9-3b71-4b59-8b0f-17ba648fc251)
+
+
+
 
 
