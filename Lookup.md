@@ -1,4 +1,7 @@
+## **NOTE** This feature/command is still in development, if you get any odd results or have any problems/suggestions please submit them to dNiym!<BR>
+
 The /lookup command can be used to pull up deathlogs, tpa information as well as detailed fight information. <BR><BR>
+
 
 Simply use /lookup by itself to start a search, you'll be shown a screen in chat like this.<BR>
 ![lookup1](https://github.com/dniym/MegaLogger/assets/7481221/6fc4ff4f-2a8b-49ee-8c21-4c42618a9190)<BR><BR>
