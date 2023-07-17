@@ -14,10 +14,11 @@ Now the screen has updated to show that we've selected Ryjaxblast<br>
 ![lookup3](https://github.com/dniym/MegaLogger/assets/7481221/9eea4829-6396-4d9b-8afa-9c3b0f97c575)<BR><BR>
 
 You may also specify a date range to narrow down the number of possible deathlogs or to search for other deaths that happened around a specific date/time. By clicking on Start Date: or End Date:<BR>
+*Note* entering a blank date when prompted will clear any current date settings.<BR>
 ![lookup7](https://github.com/dniym/MegaLogger/assets/7481221/c9f5f07a-409c-408c-9948-0dcadabcace2)<BR><BR>
 
 
-If we click on **Execute Search** in GOLD the lookup command will pull up any deathlog that Ryjaxblast was either the attacker or victim.<BR>
+If we click on **Execute Search** in GOLD the lookup command will pull up any deathlog that Ryjaxblast was the victim.<BR>
 Clicking on one of the search results will pull up the full deathlog of the matching search parameters.<BR>
 ![lookup5](https://github.com/dniym/MegaLogger/assets/7481221/f9bc0c24-a943-4a6f-99b8-b137300c2dea)<BR><BR>
 
@@ -29,7 +30,8 @@ This log shows who started the fight (if PVP) how the player died, where they di
 The **DeathLocation** link will instantly teleport you to where the player died.<BR>
 The **Fight Info** link if clicked in chat will show the fight log between the two players.<BR>
 The **Reimburse** link will load any lost items into the staff members inventory, and mark the record as reimbursed (a deathlog may only be reimbursed ONCE)<BR>
-Additionally any lost items will be shown at the bottom of the record including enchantments if any.
+The **-Lookup TPA info-** link will pull up tpa information based upon your search criteria (date/player etc).
+Additionally any lost items will be shown at the bottom of the record including enchantments if any.<BR>
 
 
 
